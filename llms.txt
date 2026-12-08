@@ -43,6 +43,7 @@
 - [Planning an affordable alcove wardrobe Walsall project](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/affordable-alcove-wardrobe-walsall/): Plan an affordable alcove wardrobe Walsall project with a clear brief, sensible storage choices and an itemized quote for your Walsall home.
 
 ## Newsroom
+- [Walsall Homeowners Can Explore Sliding Doors and Fitted Storage in New Guide](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/news/2026-12-08-walsall-homeowners-can-explore-sliding-doors-and/): Glide & Slide Ltd has published a fitted wardrobe guide for Walsall, available as a website article, YouTube video, podcast and SoundCloud audio. (2026-12-08)
 - [Glide and Slide Ltd Shares Guide to Top Rated Alcove Wardrobe Walsall](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/news/2026-11-17-glide-and-slide-ltd-shares-guide-to-top-rated/): Glide and Slide Ltd has published an alcove wardrobe guide for Walsall homeowners, with a video, podcast episode and SoundCloud audio version. (2026-11-17)
 - [Glide & Slide Ltd Shares New Alcove Wardrobe Guide](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/news/2026-11-14-glide-slide-ltd-shares-new-alcove-wardrobe-guide/): Glide & Slide Ltd has released an alcove wardrobe guide, with video, podcast and audio versions for homeowners planning fitted storage. (2026-11-14)
 - [Walsall Homeowners Can Explore Alcove Wardrobe Options in New Glide and Slide Guide](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/news/2026-11-13-walsall-homeowners-can-explore-alcove-wardrobe/): Glide & Slide Ltd has published an alcove wardrobe guide for Walsall, with versions on its website, YouTube, podcast and SoundCloud. (2026-11-13)
@@ -60,4 +61,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/glide-and-slide-ltd-fitted-sliding-wardrobes-walsa/news/rss.xml)
-- [Main resource site](https://glide-slide-alcove-walsall.localwebsites.chatgpt.site/top-rated-alcove-wardrobe-in-walsall)
+- [Main resource site](https://glide-slide-alcove-walsall.localwebsites.chatgpt.site)
